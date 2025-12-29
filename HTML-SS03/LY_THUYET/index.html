@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- form : để tạo 1 biểu mẫu thao tác với các dữ liệu -->
+     <!-- method : get : gửi dữ liệu vào url -->
+     <form action="" method="get">
+        <!-- input : tạo ra các ô cho người dùng nhập vào -->
+         <!-- type : Xác định kiểu dữ liệu người dùng nhập -->
+          <!-- placeholder : Miêu tả để người dùng biết phải nhập gì -->
+        <div>
+            <!-- lable : thẻ nhãn dán -->
+             <!--  required : bắt buộc người dùng nhập dữ liệu vào ô input đó -->
+               <!-- readonly : Chỉ đọc -->
+                <!-- value : xét dữ liệu cho ô input -->
+            <label for="userName">Tên người dùng :</label>
+            <input
+                type="text" 
+                placeholder="Nhập Tên Người Dùng" 
+                name="userName" 
+                id="userName"
+                required
+                value="Nguyễn Đức Tuyên"
+                readonly
+            >
+        </div>
+        <br>
+        <div>Tuổi :<input type="number" name="age"></div>
+        <br>
+        <div>Email : <input type="email" name="email"></div>
+        <br>
+        <div>Màu :<input type="color" name="color"></div>
+        <br>
+        <div>Ngày tháng năm sinh : <input type="date" name="date"></div>
+        <br>
+        <div>Mật khẩu :<input type="password" name="password"></div>
+        <br>
+        <div>Mật khẩu :<input type="range"></div>
+        <!-- textarea : Hệt như input nhưng có có thêm nhiều dòng : dùng để nhập bài đoạn -->
+        <textarea name="" id="" rows="10" placeholder=""></textarea>
+        <!-- radio : Chỉ được chọn 1 lựa chon duy nhất -->
+        <div>
+            <label for="nam">Nam</label>
+            <input type="radio" id="nam" name="gender" value="nam">
+            <label for="nu">Nữ</label>
+            <input type="radio" id="nu" name="gender" value="nu">
+        </div>
+        <!-- checkbox : Chọn lựa chọn - Chọn được nhiều lựa chọn -->
+          <div>
+            <label for="namCheckBox">Nam</label>
+            <input type="checkbox" id="namCheckBox" name="gender" value="nam">
+            <label for="nuCheckBox">Nữ</label>
+            <input type="checkbox" id="nuCheckBox" name="gender" value="nu">
+        </div>
+        <!-- select , option : Lựa chọn drop -->
+        <div>
+            <label for="thanhPho">Thành Phố Sinh Sống</label>
+            <select name="thanhPho" id="thanhPho" >
+                <option value="haNam">Hà Nam</option>
+                <option value="haNoi" selected>Hà Nội</option>
+                <option value="haiPhong">Hải Phòng</option>
+                <option value="ninhBinh" disabled>Ninh Bình</option>
+            </select>
+        </div>
+        <button type="submit" >Submit</button>
+     </form>
+</body>
+</html>

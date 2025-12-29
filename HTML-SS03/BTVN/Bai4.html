@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="username">Họ và tên:</label></td>
+                <td><input type="text" name="username" id="username"></td>
+            </tr>
+             <tr>
+                <td><label for="ngaySinh">Ngày sinh:</label></td>
+                <td><input type="date" name="ngaySinh" id="ngaySinh"></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Giới tính:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="Nam"> Nam
+                    <input type="radio" name="gender" value="Nữ"> Nữ
+                </td>
+            </tr>
+            <tr>
+                <td><label for="cccd">Số CCCD:</label></td>
+                <td><input type="number" name="cccd" id="cccd"></td>
+            </tr>
+            <tr>
+                <td><label for="ngayCap">Ngày cấp:</label></td>
+                <td><input type="date" name="ngayCap" id="ngayCap"></td>
+            </tr>
+            <tr>
+                <td><label for="noicap">Nơi cấp:</label></td>
+                <td><input type="text" name="noicap" id="noicap"></td>
+            </tr>
+            <tr>
+                <td><label for="sdt">Số điện thoại:</label></td>
+                <td><input type="number" name="sdt" id="sdt"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email"></td>
+            </tr>
+             <tr>
+                <td><label for="thuongChu">Địa chỉ thường trú:</label></td>
+                <td><textarea name="thuongChu" id="thuongChu"></textarea></td>
+            </tr>
+             <tr>
+                <td><label for="tamChu">Địa chỉ tạm trú:</label></td>
+                <td><textarea name="tamChu" id="tamChu"></textarea></td>
+            </tr>
+             <tr>
+                <td><label for="">Loại CCCD:</label></td>
+                <td>
+                    <input type="radio" name="cccdMoi" value="cccdMoi"> Căn cước công dân mới
+                    <input type="radio" name="cccdCu" value="cccdCu"> Căn cước công dân cũ
+                </td>
+            </tr>
+            <tr>
+                <td><label for="danToc">Dân tộc:</label></td>
+                <td><input type="text" name="danToc" id="danToc"></td>
+            </tr>
+             <tr>
+                <td><label for="tonGiao">Tôn giáo:</label></td>
+                <td><input type="text" name="tonGiao" id="tonGiao"></td>
+            </tr>
+            <tr>
+                <td><label for="quocTich">Quốc tịch:</label></td>
+                <td><input type="text" name="quocTich" id="quocTich" value="Việt Nam"></td>
+            </tr>
+            <tr>
+                <td><label for="tenBoMe">Họ tên cha/mẹ:</label></td>
+                <td><input type="text" name="tenBoMe" id="tenBoMe"></td>
+            </tr>
+            <tr>
+                <td><label for="cccdBoMe">CCCD cha/mẹ:</label></td>
+                <td><input type="number" name="cccdBoMe" id="cccdBoMe"></td>
+            </tr>
+            <tr>
+                <td><label for="thanhPho">Tỉnh/Thành phố:</label></td>
+                <td>
+                    <select name="thanhPho" id="thanhPho">
+                        <option value="thanhPho">Chọn Tỉnh/Thành phố</option>
+                        <option value="hanoi">Hà Nội</option>
+                        <option value="haiphong">Hải Phòng</option>
+                        <option value="hochiminh">TP. Hồ Chí Minh</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" value="Gửi thông tin">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
